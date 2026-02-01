@@ -1,0 +1,24 @@
+﻿{
+  "dialogues": [
+    {
+      "id": "mask_0",
+      "speaker": "Mask",
+      "content": "Welcome to this goddamn weird world."
+    },
+    {
+      "id": "mask_1",
+      "speaker": "Mask",
+      "content": "Now,WEAR YOUR MASK!!"
+    },
+    {
+      "id": "player_1",
+      "speaker": "Player",
+      "content": "Do I have a choice? :("
+    },
+    {
+      "id": "mask_2",
+      "speaker": "Mask",
+      "content": "NO,YOU DON'T :)"
+    }
+  ]
+}
